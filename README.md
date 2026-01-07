@@ -1,5 +1,5 @@
 
-# 🎬 Smart B-Roll Inserter
+#  Smart B-Roll Inserter
 
 Generate an intelligent, structured **B-roll insertion plan** for a given A-roll video using semantic understanding and AI-based reasoning.
 
@@ -77,7 +77,7 @@ Create a `.env` file inside the `backend` directory:
 OPENAI_API_KEY=your_openai_api_key_here
 ```
 
->  Do not commit the `.env` file.
+
 
 ---
 
